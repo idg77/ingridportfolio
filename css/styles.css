@@ -28,7 +28,7 @@ header{
 	gap: 1rem;
 	padding: 1rem 2rem;
 	border-bottom: 10px double var(--green);
-	position: sitcky;
+	position: sticky;
 	top: 0;
 	z-index: 100;
 	background: var(--light)
@@ -226,7 +226,7 @@ a {
 	background: var(--green);
 	color: white;
 }
-
+/* FOOTER SECTION styling */
 footer {
 	text-align: center;
 	padding: 2rem;
@@ -266,7 +266,7 @@ img.aboutme{
 	gap: 1.5rem;
 }
 }
-
+/* Used media query to set up page elements for desktop setting */
 @media (min-width: 1000px){
 	header{
 		justify-content: space-between;
