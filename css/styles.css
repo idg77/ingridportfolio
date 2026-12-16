@@ -2,6 +2,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
 /* Boilerplate code */
 html {
+	scroll-padding-top: 120px;
 	box-sizing: border-box;
 }
 *,
@@ -9,6 +10,7 @@ html {
 *:after {
 	box-sizing: inherit;
 }
+
 /* Declaring color variables */
 :root {
 	--green: #0f766e;
@@ -148,7 +150,7 @@ a {
 .button:hover {
 	opacity: 0.9;
 }
-/* Section research and development cards */
+/* Flex container for cards and cards styling */
 .cards {
 	display: flex;
 	flex-flow: row wrap;
@@ -169,7 +171,7 @@ a {
 	margin-bottom: 1rem;
 
 }
-/* Publication section styling */
+/* PUBLICATION SECTION styling */
 .pubs {
 	list-style: none;
 	padding:0;
@@ -221,7 +223,6 @@ a {
 	border-radius: 8px;
 	text-decoration: none;
 }
-
 .links a:hover {
 	background: var(--green);
 	color: white;
@@ -270,5 +271,8 @@ img.aboutme{
 @media (min-width: 1000px){
 	header{
 		justify-content: space-between;
+	}
+	html {
+	scroll-padding-top: 120px;
 	}
 }
