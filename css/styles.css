@@ -80,7 +80,8 @@ body {
 .cardaboutme1, .cardaboutme2{
 	text-align: center;
 	width: 100%;
-	max-width: 700px;
+	min-width: 300px;
+	max-width: 850px;
 }
 img.aboutme {
 	box-sizing: border-box;
@@ -266,6 +267,7 @@ html {
 /* Used media query to set up page elements for desktop setting */
 @media (min-width: 1000px){
 	header{
+		flex-direction: row;
 		justify-content: space-between;
 	}
 }
